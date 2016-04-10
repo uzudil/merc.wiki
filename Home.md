@@ -32,3 +32,6 @@ Terminals and sign-panels are sources of information the local government set up
 - Some in the defense council have been trying to reactivate the crashed alien ship at the forest of Lurr.
 - Rumor has it there is an override disk somewhere on the planet. This disk is to be used to gain access to emergency information in case of trouble, somehow...
 
+## The game
+
+The game is written in ES6 and uses [three.js](http://threejs.org/), web audio and [jszip](https://stuk.github.io/jszip/). I'd be interested to hear what you think of it. Were you able to complete the game? Too hard? Too easy? Let [me](mailto:cctorok@yahoo.com) know.
